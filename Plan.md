@@ -16,9 +16,10 @@ These are high-level questions that I encounter when doing this work. Maybe Ther
     * the study found that the the style choices and interplay features have predictive power
 
 ## Task
-### Naive Approach: Measure the predictive power of LLms with no queues on OP Malleability
-* feed a prompt -> describe the dataset -> feed LLM OP text and delta examples
-* ask the LLM to predict-then-explain how it arrived at answer
+### Naive Approach: Measure the predictive power of LLMs(with no cues) on OP Malleability
+* describe the dataset to LLM
+* feed LLM OP text and delta examples
+* loop through and ask the LLM to predict-then-explain how it arrived at answer
 
 ### Measure the Predictive Power of style on OP Malleability
 * feed a prompt that describes the dataset
