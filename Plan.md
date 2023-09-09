@@ -16,7 +16,17 @@ These are high-level questions that I encounter when doing this work. Maybe Ther
     * the study found that the the style choices and interplay features have predictive power
 
 ## Task
-### Measure the Predictive Power of style and
+### Naive Approach: Measure the predictive power of LLms with no queues on OP Malleability
+* feed a prompt -> describe the dataset -> feed LLM OP text and delta examples
+* ask the LLM to predict-then-explain how it arrived at answer
+
+### Measure the Predictive Power of style on OP Malleability
 * feed a prompt that describes the dataset
 * describe the dataset
 * feed gpt text, delta then ask it 
+
+### Measure the Predictive Power of interplay on OP Malleability
+
+
+### Measure the Predictive Power of style and interplay on OP Malleability
+
