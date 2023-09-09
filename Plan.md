@@ -16,7 +16,7 @@ These are high-level questions that I encounter when doing this work. Maybe Ther
     * the study found that the the style choices and interplay features have predictive power
 
 ## Task
-### Measure the Predictive Power of style and 
-    * feed a prompt that describes the dataset
-    * describe the dataset
-    * feed gpt text, delta then ask it 
+### Measure the Predictive Power of style and
+* feed a prompt that describes the dataset
+* describe the dataset
+* feed gpt text, delta then ask it 
