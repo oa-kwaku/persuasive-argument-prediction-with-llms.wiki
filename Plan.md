@@ -19,15 +19,15 @@ These are high-level questions that I encounter when doing this work. Maybe Ther
 ### Naive Approach: Measure the predictive power of LLMs (with no cues) on OP Malleability
 * describe the dataset to LLM
 * feed LLM OP text and delta examples
-* loop through and ask the LLM to predict-then-explain how it arrived at answer
+* loop through and ask the LLM to predict-then-explain how it arrived at the answer
 
 ### Measure the Predictive Power of style on OP Malleability
-* feed a prompt that describes the dataset
-* describe the dataset
-* feed gpt text, delta then ask it 
+* describe dataset to LLM
+* ask LLM to analyze the style features of the OP then predict
+* loop through and ask the LLM to predict-then-explain how it arrived at the answer
 
 ### Measure the Predictive Power of interplay on OP Malleability
-
+* 
 
 ### Measure the Predictive Power of style and interplay on OP Malleability
 
