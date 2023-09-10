@@ -1,8 +1,9 @@
 ## Questions
 These are high-level questions that I encounter when doing this work. Maybe Therye, outstanding, maybe I update with answers
 
-** Q: ** What parts of the experiment should I test with LLMs
-** Q: ** Could the LLMs be improved by adjusting for length
+**Q:** _What parts of the experiment should I test with LLMs_
+
+**Q:** _Could the LLMs be improved by adjusting for length_
 
 ## Assignment
 1. ### use large language models to measure the interaction dynamics
